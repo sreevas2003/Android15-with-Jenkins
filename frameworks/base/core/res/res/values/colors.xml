@@ -296,7 +296,7 @@
     <color name="system_accent3_10">#FFFBFF</color>
     <!--Shade of the Tertiary system color at 95% perceptual luminance (L* in L*a*b* color space). This value can be overlaid at runtime by OverlayManager RROs.-->
     <color name="system_accent3_50">#FFEBFA</color>
-    <!--Shade of the Tertiary system color at 90% perceptual luminance (L* in L*a*b* color space). This value can be overlaid at runtime by OverlayManager RROs.-->
+    <!--Shade of the Tertiary system color at framework_patch90% perceptual luminance (L* in L*a*b* color space). This value can be overlaid at runtime by OverlayManager RROs.-->
     <color name="system_accent3_100">#FDD7FA</color>
     <!--Shade of the Tertiary system color at 80% perceptual luminance (L* in L*a*b* color space). This value can be overlaid at runtime by OverlayManager RROs.-->
     <color name="system_accent3_200">#E0BBDD</color>
@@ -422,7 +422,7 @@
     <color name="system_palette_key_color_primary_light">#6076AC</color>
     <color name="system_palette_key_color_secondary_light">#70778B</color>
     <color name="system_palette_key_color_tertiary_light">#8C6D8C</color>
-    <color name="system_primary_light">#475D92</color>
+    <color name="system_primary_light">#00FF00</color>
     <color name="system_primary_container_light">#D9E2FF</color>
     <color name="system_scrim_light">#000000</color>
     <color name="system_secondary_light">#575E71</color>
@@ -472,7 +472,7 @@
     <color name="system_palette_key_color_primary_dark">#6076AC</color>
     <color name="system_palette_key_color_secondary_dark">#70778B</color>
     <color name="system_palette_key_color_tertiary_dark">#8C6D8C</color>
-    <color name="system_primary_dark">#B0C6FF</color>
+    <color name="system_primary_dark">#00FF00</color>
     <color name="system_primary_container_dark">#2F4578</color>
     <color name="system_scrim_dark">#000000</color>
     <color name="system_secondary_dark">#C0C6DC</color>
